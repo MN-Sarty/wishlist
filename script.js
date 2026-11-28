@@ -12,7 +12,8 @@ const wishlistData = {
     "EFT of N$200",
     "A gift card",
     "An umbrella with blue in the design",
-    "Feather pillow"
+    "Feather pillow",
+    {label: "Star hair clips", url:"https://pin.it/3xikGwnk7"}
   ],
   exercise: [
     "White or baby blue yoga mat",
