@@ -42,6 +42,10 @@ const wishlistData = {
     "A box of chocolate ice lollies",
     "Chillie Bites",
     "A tub of CHOCOLATE ice cream",
+  ],
+  clothes: [
+    "Fitted white t-shirt xs",
+    "White tank top xs",
   ]
 };
 
