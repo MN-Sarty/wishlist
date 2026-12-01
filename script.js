@@ -20,9 +20,7 @@ const wishlistData = {
     "Resistance band"
   ],
   jewellery: [
-    {label: "Bow bracelete N$100", url:"https://vt.tiktok.com/ZSsY4S2Sj/"},
     {label: "Nose hoop N$100", url:"https://vt.tiktok.com/ZSsY4y8C6/"},
-    {label: "Gold heart necklace N$80", url:"https//vt.tiktok.com/ZSsY4H8Tv"}
   ],
   scents: [
     "Ariana Grande Thank U Next body mist N$400",
@@ -31,7 +29,6 @@ const wishlistData = {
   ],
   sewing: [
     "Bobbin case from PNA N$40",
-    "Bobbins from PNA N$10"
   ],
   makeup: [
     {label:"Raspberry Jelly lip gloss N$80", url:"https://www.instagram.com/p/DcGxjDVNCRD/?dmpr=MTAwcnJvOHB1eXVoNg=="},
