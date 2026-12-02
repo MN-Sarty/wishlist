@@ -9,7 +9,7 @@ const wishlistData = {
     "Power bank"
   ],
   miscellenous: [
-    "EFT of N$200",
+    "EFT of N$400",
     "A gift card",
     "An umbrella with blue in the design",
     "Feather pillow",
@@ -34,6 +34,7 @@ const wishlistData = {
   makeup: [
     {label:"Raspberry Jelly lip gloss N$80", url:"https://www.instagram.com/p/DcGxjDVNCRD/?dmpr=MTAwcnJvOHB1eXVoNg=="},
     {label: "Summer Fridays lip gloss, Brown sugar and cherry N$200", url:"https://www.instagram.com/p/DbhKNhKiMr_/?fqnt=MW83c3d2cHZ6eHhuYw=="},
+    "Setting spray",
 
   ],
   food: [
