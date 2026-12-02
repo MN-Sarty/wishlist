@@ -44,7 +44,19 @@ const wishlistData = {
   clothes: [
     "Fitted white t-shirt xs",
     "White tank top xs",
-  ]
+  ],
+  clay: [
+    "Air dry WHITE clay",
+    "Sponge",
+    "Sanding paper",
+    "White acrylic paint",
+    "Baby blue acrylic paint",
+    "Black acrylic paint",
+    "Medium sized paint brush",
+    "Skinny liner paint brush",
+    "Flat brush",
+    "Mod podge",
+  ],
 };
 
 const modal = document.getElementById("envelopeModal");
