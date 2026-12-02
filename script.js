@@ -13,7 +13,8 @@ const wishlistData = {
     "A gift card",
     "An umbrella with blue in the design",
     "Feather pillow",
-    {label: "Star hair clips", url:"https://pin.it/3xikGwnk7"}
+    {label: "Star hair clips", url:"https://pin.it/3xikGwnk7"},
+    "Claw clip",
   ],
   exercise: [
     "White or baby blue yoga mat",
