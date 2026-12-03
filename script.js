@@ -47,7 +47,10 @@ const wishlistData = {
   ],
   clay: [
     "Air dry WHITE clay",
+    "Rolling pin",
     "Sponge",
+    "Crafting knife",
+    "Sculpting tools",
     "Sanding paper",
     "White acrylic paint",
     "Baby blue acrylic paint",
