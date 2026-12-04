@@ -4,7 +4,7 @@ const wishlistData = {
     "Long Tripod stand",
     "C Type vlogging microphone",
     "Hair straightener",
-    "Tablet with stylus",
+    "Samsung S10 tablet with stylus ~N$12 000",
     "Second hand digital camera",
     "Power bank"
   ],
