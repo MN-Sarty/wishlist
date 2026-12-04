@@ -42,8 +42,9 @@ const wishlistData = {
     "A tub of CHOCOLATE ice cream",
   ],
   clothes: [
-    "Fitted white t-shirt xs",
-    "White tank top xs",
+    "Fitted white t-shirt xs/ss",
+    "White tank top xs/ss",
+    "Fitted black t-shirt xs/ss",
   ],
   clay: [
     "Air dry WHITE clay",
@@ -52,6 +53,7 @@ const wishlistData = {
     "Crafting knife",
     "Sculpting tools",
     "Sanding paper",
+    "Paint palette",
     "White acrylic paint",
     "Baby blue acrylic paint",
     "Black acrylic paint",
