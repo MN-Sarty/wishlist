@@ -35,7 +35,7 @@ const wishlistData = {
     {label:"Raspberry Jelly lip gloss N$80", url:"https://www.instagram.com/p/DcGxjDVNCRD/?dmpr=MTAwcnJvOHB1eXVoNg=="},
     {label: "Summer Fridays lip gloss, Brown sugar and cherry N$200", url:"https://www.instagram.com/p/DbhKNhKiMr_/?fqnt=MW83c3d2cHZ6eHhuYw=="},
     "Setting spray",
-
+    "Light blue and white eye shadow palette",
   ],
   food: [
     "A box of chocolate ice lollies",
