@@ -30,6 +30,7 @@ const wishlistData = {
   ],
   sewing: [
     "Bobbin case from PNA N$40",
+    {label:"Pinking Shears", url:"https://pin.it/2FZBKAsbN"},
   ],
   makeup: [
     {label:"Raspberry Jelly lip gloss N$80", url:"https://www.instagram.com/p/DcGxjDVNCRD/?dmpr=MTAwcnJvOHB1eXVoNg=="},
