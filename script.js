@@ -47,22 +47,6 @@ const wishlistData = {
     "White tank top xs/ss",
     "Fitted black t-shirt xs/ss",
   ],
-  clay: [
-    "Air dry WHITE clay",
-    "Rolling pin",
-    "Sponge",
-    "Crafting knife",
-    "Sculpting tools",
-    "Sanding paper",
-    "Paint palette",
-    "White acrylic paint",
-    "Baby blue acrylic paint",
-    "Black acrylic paint",
-    "Medium sized paint brush",
-    "Skinny liner paint brush",
-    "Flat brush",
-    "Mod podge",
-  ],
 };
 
 const modal = document.getElementById("envelopeModal");
